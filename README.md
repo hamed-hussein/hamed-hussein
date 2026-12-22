@@ -8,11 +8,6 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="middle">
-<img
-  src="https://i.ibb.co/xSwXTrSB/hamedprodev.png"
-  alt="HamedProDev"
-  width="100%"
-/>
 </td>
 
 <td width="50%" align="center" valign="middle">
