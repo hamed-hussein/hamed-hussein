@@ -2,7 +2,8 @@
 
 <img src="hero.svg" width="100%" alt="hero">
 
-<img src="https://i.ibb.co/SXK5gSny/hamedhussein.png" width="180" alt="Hamed Hussein">
+<img src="https://i.ibb.co/SXK5gSny/hamedhussein.png" width="49%" alt="Hamed Hussein">
+<img src="map.svg" width="49%" alt="From Kigali to the world">
 
 <a href="https://www.hamedhussein.is-a.dev/"><img src="c_site.svg" width="32%" alt="c_site"></a>
 <a href="https://www.linkedin.com/in/hamedhussein"><img src="c_linkedin.svg" width="32%" alt="c_linkedin"></a>
